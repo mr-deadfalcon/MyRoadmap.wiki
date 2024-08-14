@@ -1,1 +1,0 @@
-https://devops.lifeisfile.com/#courses
